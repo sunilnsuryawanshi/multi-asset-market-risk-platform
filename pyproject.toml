@@ -1,0 +1,19 @@
+
+[project]
+name = "multi-asset-market-risk-platform"
+version = "0.1.0"
+description = "A multi-asset market risk and portfolio analytics platform built with Python and Databricks."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "yfinance>=1.8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/market_risk_platform"]
